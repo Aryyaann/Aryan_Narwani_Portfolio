@@ -6,6 +6,12 @@ Intelligences* on the page and fixed the hero name being cut on phones
 last step: a real message was sent on 2026-11-24 (Supabase 201, Formspree 200,
 `docs/qa/M3-live-test.md`) but has not been seen in an inbox; owner action #1.
 
+## 2026-12-17
+
+M3 verified: the test message sent from https://aryannarwani.com on 2026-11-24 at 13:15 UTC arrived
+from Formspree (noreply@formspree.io) addressed to info@aryannarwani.com, in the inbox of Aryan's
+Gmail (found through the Gmail connector, on his order). OWNER_ACTIONS #1 closed; nothing is open.
+
 ## Next
 
 1. When Aryan confirms the test email arrived (#1), mark M3 verified (4/4) and delete #1.
